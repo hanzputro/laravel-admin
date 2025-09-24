@@ -14,5 +14,5 @@
 - `git fetch origin`
 - `git checkout -b main`
 - `git add .`
-- `git commit "setup"`
-- `git push origin `
+- `git commit -m 'setup'`
+- `git push --set-upstream origin main`
