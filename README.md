@@ -15,7 +15,10 @@
 - `git init`
 - `git remote add origin git@github.com:hanzputro/laravel-admin.git`
 - `git fetch origin`
-- `git checkout -b main`
+- `git checkout -b master`
 - `git add .`
 - `git commit -m 'setup'`
-- `git push --set-upstream origin main`
+- `git push --set-upstream origin master`
+
+# Add Json Web Token (JWT)
+- install laravel/sanctum for enabling the API, adding API Routes `php artisan install:api`
